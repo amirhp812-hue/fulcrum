@@ -1,0 +1,316 @@
+{
+  "ctor": {
+    "params": [],
+    "kwparams": {}
+  },
+  "methods": {
+    "cancel_case": {
+      "params": [
+        [
+          "case_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "deposit_credit": {
+      "params": [],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": true
+    },
+    "get_accounting": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_available_credit": {
+      "params": [
+        [
+          "owner_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "get_case": {
+      "params": [
+        [
+          "sponsor_text",
+          "string"
+        ],
+        [
+          "case_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_case_bundle": {
+      "params": [
+        [
+          "sponsor_text",
+          "string"
+        ],
+        [
+          "case_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_case_count": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "get_info": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_position": {
+      "params": [
+        [
+          "sponsor_text",
+          "string"
+        ],
+        [
+          "case_id",
+          "string"
+        ],
+        [
+          "claimant_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_record": {
+      "params": [
+        [
+          "owner_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_ruling_prompt": {
+      "params": [
+        [
+          "sponsor_text",
+          "string"
+        ],
+        [
+          "case_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "list_cases": {
+      "params": [
+        [
+          "offset",
+          "int"
+        ],
+        [
+          "limit",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "open_case": {
+      "params": [
+        [
+          "case_id",
+          "string"
+        ],
+        [
+          "title_text",
+          "string"
+        ],
+        [
+          "charter_text",
+          "string"
+        ],
+        [
+          "claimants_text",
+          "string"
+        ],
+        [
+          "default_shares_text",
+          "string"
+        ],
+        [
+          "pot_wei",
+          "int"
+        ],
+        [
+          "bond_wei",
+          "int"
+        ],
+        [
+          "seal_by",
+          "int"
+        ],
+        [
+          "reveal_by",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "string",
+      "payable": false
+    },
+    "preview_outcome": {
+      "params": [
+        [
+          "sponsor_text",
+          "string"
+        ],
+        [
+          "case_id",
+          "string"
+        ],
+        [
+          "estimate_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "reseal_position": {
+      "params": [
+        [
+          "sponsor_text",
+          "string"
+        ],
+        [
+          "case_id",
+          "string"
+        ],
+        [
+          "commitment_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "resolve_case": {
+      "params": [
+        [
+          "sponsor_text",
+          "string"
+        ],
+        [
+          "case_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "reveal_position": {
+      "params": [
+        [
+          "sponsor_text",
+          "string"
+        ],
+        [
+          "case_id",
+          "string"
+        ],
+        [
+          "statement_text",
+          "string"
+        ],
+        [
+          "shares_text",
+          "string"
+        ],
+        [
+          "salt_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "seal_position": {
+      "params": [
+        [
+          "sponsor_text",
+          "string"
+        ],
+        [
+          "case_id",
+          "string"
+        ],
+        [
+          "commitment_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "withdraw_credit": {
+      "params": [],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "withdraw_position": {
+      "params": [
+        [
+          "sponsor_text",
+          "string"
+        ],
+        [
+          "case_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    }
+  }
+}
