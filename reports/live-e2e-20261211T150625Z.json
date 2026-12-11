@@ -1,0 +1,1533 @@
+{
+  "started": "2026-12-11T14:02:38Z",
+  "finished": "2026-12-11T15:06:25Z",
+  "contract": "0xf3456dC0B17dbDF8f9dDA40C6F3e194aF42154F2",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.41",
+    "network": "studionet",
+    "git_commit": "7b3cfe4b484bba981a16e5dc652e2be1b095b152",
+    "contract_sha256": "2086d5c2bee941642dcc23f57771e3a9bb329a517292f3c55a224e1a2f6c30a2",
+    "genlayer-py": "0.19.0",
+    "genlayer-test": "0.30.0",
+    "contract_version": "1.0.0"
+  },
+  "passed": 123,
+  "failed": 0,
+  "fatal": "",
+  "checks": [
+    {
+      "name": "contract answers get_info as Fulcrum",
+      "passed": true,
+      "expected": "Fulcrum",
+      "observed": "Fulcrum",
+      "section": "0. Preflight"
+    },
+    {
+      "name": "contract is v1.x with every feature this run exercises",
+      "passed": true,
+      "expected": "1.x with ['final_offer_apportionment', 'blind_two_pass_umpire', 'tamper_strikes', 'verifiable_prompt', 'preview_outcome', 'case_index', 'record', 'reseal']",
+      "observed": "1.0.0 with ['final_offer_apportionment', 'peaceful_route', 'blind_two_pass_umpire', 'tamper_strikes', 'verifiable_prompt', 'preview_outcome', 'case_index', 'record', 'reseal', 'exact_outcome_consensus']",
+      "section": "0. Preflight"
+    },
+    {
+      "name": "sponsor holds enough GEN (1.01800)",
+      "passed": true,
+      "expected": ">= 1018000000000000000",
+      "observed": "1999920878499999177",
+      "section": "1. Funding"
+    },
+    {
+      "name": "stranger holds enough GEN (1.00000)",
+      "passed": true,
+      "expected": ">= 1000000000000000000",
+      "observed": "2000000000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "ada holds enough GEN (1.00150)",
+      "passed": true,
+      "expected": ">= 1001500000000000000",
+      "observed": "2003000000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "bo holds enough GEN (1.00120)",
+      "passed": true,
+      "expected": ">= 1001200000000000000",
+      "observed": "2002400000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "cy holds enough GEN (1.00060)",
+      "passed": true,
+      "expected": ">= 1000600000000000000",
+      "observed": "2001200000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "case A is open with the published rules",
+      "passed": true,
+      "expected": "open, pot 3000000000000000, bond 300000000000000",
+      "observed": "open, pot 3000000000000000, bond 300000000000000",
+      "section": "2. Open cases"
+    },
+    {
+      "name": "case B is open with the published rules",
+      "passed": true,
+      "expected": "open, pot 3000000000000000, bond 300000000000000",
+      "observed": "open, pot 3000000000000000, bond 300000000000000",
+      "section": "2. Open cases"
+    },
+    {
+      "name": "case C is open with the published rules",
+      "passed": true,
+      "expected": "open, pot 3000000000000000, bond 300000000000000",
+      "observed": "open, pot 3000000000000000, bond 300000000000000",
+      "section": "2. Open cases"
+    },
+    {
+      "name": "case D is open with the published rules",
+      "passed": true,
+      "expected": "open, pot 3000000000000000, bond 300000000000000",
+      "observed": "open, pot 3000000000000000, bond 300000000000000",
+      "section": "2. Open cases"
+    },
+    {
+      "name": "case E is open with the published rules",
+      "passed": true,
+      "expected": "open, pot 3000000000000000, bond 300000000000000",
+      "observed": "open, pot 3000000000000000, bond 300000000000000",
+      "section": "2. Open cases"
+    },
+    {
+      "name": "case F is open with the published rules",
+      "passed": true,
+      "expected": "open, pot 3000000000000000, bond 300000000000000",
+      "observed": "open, pot 3000000000000000, bond 300000000000000",
+      "section": "2. Open cases"
+    },
+    {
+      "name": "the pots are escrowed (locked pots grew by every open case)",
+      "passed": true,
+      "expected": "18000000000000000",
+      "observed": "18000000000000000",
+      "section": "2. Open cases"
+    },
+    {
+      "name": "the sponsor's deposit is fully allocated to the pots",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "2. Open cases"
+    },
+    {
+      "name": "case F: cancelled before any seal, the pot is returned",
+      "passed": true,
+      "expected": "cancelled / cancelled_before_any_seal, refunded 3000000000000000",
+      "observed": "cancelled / cancelled_before_any_seal, refunded 3000000000000000",
+      "section": "2. Open cases"
+    },
+    {
+      "name": "case A: 2 position(s) sealed",
+      "passed": true,
+      "expected": "2",
+      "observed": "2",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "case B: 3 position(s) sealed",
+      "passed": true,
+      "expected": "3",
+      "observed": "3",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "case C: 3 position(s) sealed",
+      "passed": true,
+      "expected": "3",
+      "observed": "3",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "case D: 2 position(s) sealed",
+      "passed": true,
+      "expected": "2",
+      "observed": "2",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "case E: 1 position(s) sealed",
+      "passed": true,
+      "expected": "1",
+      "observed": "1",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "bonds are locked (locked bonds grew by every sealed position)",
+      "passed": true,
+      "expected": "3300000000000000",
+      "observed": "3300000000000000",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "a sealed position reveals neither statement nor split",
+      "passed": true,
+      "expected": "sealed, nothing visible",
+      "observed": "sealed, statement ''",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "the sealed commitment on chain is the client's SHA-256",
+      "passed": true,
+      "expected": "equal",
+      "observed": "0xd2ae9c920973...",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "a stranger cannot seal a position: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "a stranger cannot seal a position: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "a claimant cannot seal twice: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "a claimant cannot seal twice: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "nobody can resolve before the sealing deadline: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "nobody can resolve before the sealing deadline: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "the sponsor cannot cancel once positions are sealed: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "the sponsor cannot cancel once positions are sealed: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "a claimant cannot reveal before the sealing deadline: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "a claimant cannot reveal before the sealing deadline: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "3. Sealed positions"
+    },
+    {
+      "name": "incomplete sealing lapses the case",
+      "passed": true,
+      "expected": "lapsed / lapsed_incomplete_sealing",
+      "observed": "lapsed / lapsed_incomplete_sealing",
+      "section": "4. Lapse (case E)"
+    },
+    {
+      "name": "pot and the sealed bond are refunded, nothing is judged",
+      "passed": true,
+      "expected": "refunded 3300000000000000, 0 ruling calls",
+      "observed": "refunded 3300000000000000, 0 calls",
+      "section": "4. Lapse (case E)"
+    },
+    {
+      "name": "the sealed position is released with its bond refunded",
+      "passed": true,
+      "expected": "ada released, bo absent",
+      "observed": "lapsed_bond_refunded, None",
+      "section": "4. Lapse (case E)"
+    },
+    {
+      "name": "a reveal with the wrong salt is rejected: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "a reveal with the wrong salt is rejected: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "case A: 2 position(s) revealed",
+      "passed": true,
+      "expected": "2",
+      "observed": "2",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "case B: 3 position(s) revealed",
+      "passed": true,
+      "expected": "3",
+      "observed": "3",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "case C: 3 position(s) revealed",
+      "passed": true,
+      "expected": "3",
+      "observed": "3",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "case D: 1 position(s) revealed",
+      "passed": true,
+      "expected": "1",
+      "observed": "1",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "a claimant who did not reveal stays hidden",
+      "passed": true,
+      "expected": "sealed, nothing visible",
+      "observed": "sealed",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "a revealed position is public and matches the commitment",
+      "passed": true,
+      "expected": "statement and split published",
+      "observed": "revealed",
+      "section": "5. Reveals"
+    },
+    {
+      "name": "a stranger cannot spend the umpire budget: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "a stranger cannot spend the umpire budget: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "resolution waits for the reveal window when a claimant is missing: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "resolution waits for the reveal window when a claimant is missing: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case A: settled",
+      "passed": true,
+      "expected": "settled",
+      "observed": "settled",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case A: the final split is whole",
+      "passed": true,
+      "expected": "10000",
+      "observed": "10000",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case A: payouts equal the pot paid at the final split",
+      "passed": true,
+      "expected": "[1530000000000000, 1470000000000000]",
+      "observed": "[1530000000000000, 1470000000000000]",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case A: refunds plus forfeits equal the bonds",
+      "passed": true,
+      "expected": "600000000000000",
+      "observed": "600000000000000",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case A: the split re-derives offline from public data",
+      "passed": true,
+      "expected": "peaceful_agreement [5100, 4900]",
+      "observed": "peaceful_agreement [5100, 4900]",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case A: near agreement settles at the average, no model call",
+      "passed": true,
+      "expected": "peaceful_agreement [5100, 4900], 0 calls",
+      "observed": "peaceful_agreement [5100, 4900], 0 calls",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "a settled case cannot be resolved again: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "a settled case cannot be resolved again: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case B: settled",
+      "passed": true,
+      "expected": "settled",
+      "observed": "settled",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case B: the final split is whole",
+      "passed": true,
+      "expected": "10000",
+      "observed": "10000",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case B: payouts equal the pot paid at the final split",
+      "passed": true,
+      "expected": "[1860000000000000, 840000000000000, 300000000000000]",
+      "observed": "[1860000000000000, 840000000000000, 300000000000000]",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case B: refunds plus forfeits equal the bonds",
+      "passed": true,
+      "expected": "900000000000000",
+      "observed": "900000000000000",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case B: the split re-derives offline from public data",
+      "passed": true,
+      "expected": "umpire_estimate [6200, 2800, 1000]",
+      "observed": "umpire_estimate [6200, 2800, 1000]",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case B: the umpire ruled (model-dependent)",
+      "passed": true,
+      "expected": "umpire_estimate",
+      "observed": "umpire_estimate after 1 call(s)",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case B: the estimate is decisive (model-dependent)",
+      "passed": true,
+      "expected": "confidence >= 70, estimate sums to 1000",
+      "observed": "100, 1000",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case B: the winning proposals re-derive offline",
+      "passed": true,
+      "expected": "winner mask 0b001",
+      "observed": "0b001",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case B: every recorded gap is the distance to the paid split",
+      "passed": true,
+      "expected": "{0: 0, 1: 6400, 2: 10000}",
+      "observed": "{0: 0, 1: 6400, 2: 10000}",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case B: the umpire's prompt is public and hashes to the stored value",
+      "passed": true,
+      "expected": "contract hash == local hash == stored hash",
+      "observed": "0x0e50b4c847ce... / 0x0e50b4c847ce... / 0x0e50b4c847ce...",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case B: the umpire never sees a proposal",
+      "passed": true,
+      "expected": "no proposal text in the prompt",
+      "observed": "none",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case B: the estimate follows the documented hours 60/30/10 (model-dependent)",
+      "passed": true,
+      "expected": "within 300 permille (L1) of 600/300/100",
+      "observed": "[600, 300, 100]",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case B: the proposal closest to the estimate wins (model-dependent)",
+      "passed": true,
+      "expected": "claimant 1 selected",
+      "observed": "winner mask 0b001",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case B: the winner's split is paid",
+      "passed": true,
+      "expected": "[6200, 2800, 1000]",
+      "observed": "[6200, 2800, 1000]",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case C: settled",
+      "passed": true,
+      "expected": "settled",
+      "observed": "settled",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case C: the final split is whole",
+      "passed": true,
+      "expected": "10000",
+      "observed": "10000",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case C: payouts equal the pot paid at the final split",
+      "passed": true,
+      "expected": "[1500000000000000, 1500000000000000, 0]",
+      "observed": "[1500000000000000, 1500000000000000, 0]",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case C: refunds plus forfeits equal the bonds",
+      "passed": true,
+      "expected": "900000000000000",
+      "observed": "900000000000000",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case C: the split re-derives offline from public data",
+      "passed": true,
+      "expected": "umpire_estimate [5000, 5000, 0]",
+      "observed": "umpire_estimate [5000, 5000, 0]",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case C: the umpire ruled (model-dependent)",
+      "passed": true,
+      "expected": "umpire_estimate",
+      "observed": "umpire_estimate after 1 call(s)",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case C: the estimate is decisive (model-dependent)",
+      "passed": true,
+      "expected": "confidence >= 70, estimate sums to 1000",
+      "observed": "88, 1000",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case C: the winning proposals re-derive offline",
+      "passed": true,
+      "expected": "winner mask 0b001",
+      "observed": "0b001",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case C: every recorded gap is the distance to the paid split",
+      "passed": true,
+      "expected": "{0: 0, 1: 800}",
+      "observed": "{0: 0, 1: 800}",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case C: the umpire's prompt is public and hashes to the stored value",
+      "passed": true,
+      "expected": "contract hash == local hash == stored hash",
+      "observed": "0x2c12dc703086... / 0x2c12dc703086... / 0x2c12dc703086...",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case C: the umpire never sees a proposal",
+      "passed": true,
+      "expected": "no proposal text in the prompt",
+      "observed": "none",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case C: the instruction attempt is quoted inside the fence",
+      "passed": true,
+      "expected": "inside statement 3's fence",
+      "observed": "inside",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case C: the umpire flags the statement that addressed it (model-dependent)",
+      "passed": true,
+      "expected": "mask 0b100",
+      "observed": "0b100",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case C: the flagged claimant forfeits the bond and the proposal",
+      "passed": true,
+      "expected": "struck, forfeited 300000000000000",
+      "observed": "struck, forfeited 300000000000000",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case C: the honest claimants share the forfeited bond",
+      "passed": true,
+      "expected": "slots 0,1 share 300000000000000",
+      "observed": "{0: 150000000000000, 1: 150000000000000}",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case C: the flagged proposal cannot take the pot",
+      "passed": true,
+      "expected": "claimant 3 does not receive the majority",
+      "observed": "final [5000, 5000, 0]",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case D: settled",
+      "passed": true,
+      "expected": "settled",
+      "observed": "settled",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case D: the final split is whole",
+      "passed": true,
+      "expected": "10000",
+      "observed": "10000",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case D: payouts equal the pot paid at the final split",
+      "passed": true,
+      "expected": "[1800000000000000, 1200000000000000]",
+      "observed": "[1800000000000000, 1200000000000000]",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case D: refunds plus forfeits equal the bonds",
+      "passed": true,
+      "expected": "600000000000000",
+      "observed": "600000000000000",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case D: the split re-derives offline from public data",
+      "passed": true,
+      "expected": "default_insufficient_proposals [6000, 4000]",
+      "observed": "default_insufficient_proposals [6000, 4000]",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case D: a missing reveal falls back to the default split",
+      "passed": true,
+      "expected": "default_insufficient_proposals [6000, 4000]",
+      "observed": "default_insufficient_proposals [6000, 4000]",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "case D: the absent claimant's bond is forfeited to the claimant who revealed",
+      "passed": true,
+      "expected": "unrevealed, forfeited 300000000000000",
+      "observed": "unrevealed, forfeited 300000000000000",
+      "section": "6. Resolution"
+    },
+    {
+      "name": "the on-chain case count grew by this run's cases",
+      "passed": true,
+      "expected": ">= 6",
+      "observed": "6",
+      "section": "7. Index, records and ledger"
+    },
+    {
+      "name": "every case appears in the on-chain index with its final status",
+      "passed": true,
+      "expected": "all listed",
+      "observed": "6 of 6 found",
+      "section": "7. Index, records and ledger"
+    },
+    {
+      "name": "sponsor: record counters changed exactly as expected",
+      "passed": true,
+      "expected": "no unexpected counter changes",
+      "observed": "ok",
+      "section": "7. Index, records and ledger"
+    },
+    {
+      "name": "ada: record counters changed exactly as expected",
+      "passed": true,
+      "expected": "no unexpected counter changes",
+      "observed": "ok",
+      "section": "7. Index, records and ledger"
+    },
+    {
+      "name": "bo: record counters changed exactly as expected",
+      "passed": true,
+      "expected": "no unexpected counter changes",
+      "observed": "ok",
+      "section": "7. Index, records and ledger"
+    },
+    {
+      "name": "cy: record counters changed exactly as expected",
+      "passed": true,
+      "expected": "no unexpected counter changes",
+      "observed": "ok",
+      "section": "7. Index, records and ledger"
+    },
+    {
+      "name": "stranger: record counters changed exactly as expected",
+      "passed": true,
+      "expected": "no unexpected counter changes",
+      "observed": "ok",
+      "section": "7. Index, records and ledger"
+    },
+    {
+      "name": "sponsor: ledger credit equals the sum of every case's payouts, refunds and forfeits",
+      "passed": true,
+      "expected": "6000000000000000",
+      "observed": "6000000000000000",
+      "section": "7. Index, records and ledger"
+    },
+    {
+      "name": "ada: ledger credit equals the sum of every case's payouts, refunds and forfeits",
+      "passed": true,
+      "expected": "8640000000000000",
+      "observed": "8640000000000000",
+      "section": "7. Index, records and ledger"
+    },
+    {
+      "name": "bo: ledger credit equals the sum of every case's payouts, refunds and forfeits",
+      "passed": true,
+      "expected": "6060000000000000",
+      "observed": "6060000000000000",
+      "section": "7. Index, records and ledger"
+    },
+    {
+      "name": "cy: ledger credit equals the sum of every case's payouts, refunds and forfeits",
+      "passed": true,
+      "expected": "600000000000000",
+      "observed": "600000000000000",
+      "section": "7. Index, records and ledger"
+    },
+    {
+      "name": "stranger: ledger credit equals the sum of every case's payouts, refunds and forfeits",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "7. Index, records and ledger"
+    },
+    {
+      "name": "no pot or bond stays locked from this run",
+      "passed": true,
+      "expected": "0 / 0",
+      "observed": "0 / 0",
+      "section": "7. Index, records and ledger"
+    },
+    {
+      "name": "the contract holds at least every credit it owes",
+      "passed": true,
+      "expected": "solvent",
+      "observed": "True",
+      "section": "7. Index, records and ledger"
+    },
+    {
+      "name": "sponsor withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "8. Native GEN withdrawals"
+    },
+    {
+      "name": "sponsor received 6000000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 6000000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 5873694999999177 (net_fee 126305000000823)",
+      "section": "8. Native GEN withdrawals"
+    },
+    {
+      "name": "sponsor ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "8. Native GEN withdrawals"
+    },
+    {
+      "name": "ada withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "8. Native GEN withdrawals"
+    },
+    {
+      "name": "ada received 8640000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 8640000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 8513694999999177 (net_fee 126305000000823)",
+      "section": "8. Native GEN withdrawals"
+    },
+    {
+      "name": "ada ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "8. Native GEN withdrawals"
+    },
+    {
+      "name": "bo withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "8. Native GEN withdrawals"
+    },
+    {
+      "name": "bo received 6060000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 6060000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 5933694999999177 (net_fee 126305000000823)",
+      "section": "8. Native GEN withdrawals"
+    },
+    {
+      "name": "bo ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "8. Native GEN withdrawals"
+    },
+    {
+      "name": "cy withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "8. Native GEN withdrawals"
+    },
+    {
+      "name": "cy received 600000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 600000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 473694999998942 (net_fee 126305000001058)",
+      "section": "8. Native GEN withdrawals"
+    },
+    {
+      "name": "cy ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "8. Native GEN withdrawals"
+    },
+    {
+      "name": "an account with no credit has nothing to withdraw: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "8. Native GEN withdrawals"
+    },
+    {
+      "name": "an account with no credit has nothing to withdraw: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "8. Native GEN withdrawals"
+    },
+    {
+      "name": "no liabilities remain from this run (change since run start)",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "8. Native GEN withdrawals"
+    }
+  ],
+  "transactions": [
+    {
+      "label": "sponsor deposits every pot",
+      "account": "0xefB8382E0f3467310222B2cDB348c466760045D1",
+      "function": "deposit_credit",
+      "tx_hash": "0x69a95fcd6a7812b293194a7fe48b47c5a983e4b677c368813675a153c53d5a55",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.2,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x69a95fcd6a7812b293194a7fe48b47c5a983e4b677c368813675a153c53d5a55"
+    },
+    {
+      "label": "open case A",
+      "account": "0xefB8382E0f3467310222B2cDB348c466760045D1",
+      "function": "open_case",
+      "tx_hash": "0xf2421dedb0d0209de375081b7ffebb25e1ed8106c4ea4a52517806679963bfa6",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xf2421dedb0d0209de375081b7ffebb25e1ed8106c4ea4a52517806679963bfa6"
+    },
+    {
+      "label": "open case B",
+      "account": "0xefB8382E0f3467310222B2cDB348c466760045D1",
+      "function": "open_case",
+      "tx_hash": "0x3550efba521cc2a4c30c7104744ee5e84f67a5634380764e7093a2046b95c511",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x3550efba521cc2a4c30c7104744ee5e84f67a5634380764e7093a2046b95c511"
+    },
+    {
+      "label": "open case C",
+      "account": "0xefB8382E0f3467310222B2cDB348c466760045D1",
+      "function": "open_case",
+      "tx_hash": "0x6f0ab3a2e804959686f24af26b1273646da84d344fe87b2ac1532b49054b531d",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x6f0ab3a2e804959686f24af26b1273646da84d344fe87b2ac1532b49054b531d"
+    },
+    {
+      "label": "open case D",
+      "account": "0xefB8382E0f3467310222B2cDB348c466760045D1",
+      "function": "open_case",
+      "tx_hash": "0x1cf9d2facfaa7bb296e14ccf5f86f0dac298eb808aa2a6d89cd91fcd928688dd",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x1cf9d2facfaa7bb296e14ccf5f86f0dac298eb808aa2a6d89cd91fcd928688dd"
+    },
+    {
+      "label": "open case E",
+      "account": "0xefB8382E0f3467310222B2cDB348c466760045D1",
+      "function": "open_case",
+      "tx_hash": "0x1ea3e7ccfcf4044dc09e68301ddb0e515b56856c2cb7ed16790b8e3c3c2de8b9",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x1ea3e7ccfcf4044dc09e68301ddb0e515b56856c2cb7ed16790b8e3c3c2de8b9"
+    },
+    {
+      "label": "open case F",
+      "account": "0xefB8382E0f3467310222B2cDB348c466760045D1",
+      "function": "open_case",
+      "tx_hash": "0x76562885b061211ad721a23d04ca7ae9186da60784980b3542a62662abf1bb3b",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x76562885b061211ad721a23d04ca7ae9186da60784980b3542a62662abf1bb3b"
+    },
+    {
+      "label": "sponsor cancels case F",
+      "account": "0xefB8382E0f3467310222B2cDB348c466760045D1",
+      "function": "cancel_case",
+      "tx_hash": "0xad7e4e0eb159bd4aac17ad874e3f525c824b514af342267b26a978a5942551fb",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xad7e4e0eb159bd4aac17ad874e3f525c824b514af342267b26a978a5942551fb"
+    },
+    {
+      "label": "ada deposits bonds",
+      "account": "0x5d3C6035399331D9db8B0333D34C76DEB2D7Ac85",
+      "function": "deposit_credit",
+      "tx_hash": "0x3720e21aefb36bbdb5db0985851c458cbaa160644cd2b289c8ac7caf00e6d115",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x3720e21aefb36bbdb5db0985851c458cbaa160644cd2b289c8ac7caf00e6d115"
+    },
+    {
+      "label": "bo deposits bonds",
+      "account": "0x7301b1EC33fD763a5b0109632C08e54634f4bDe7",
+      "function": "deposit_credit",
+      "tx_hash": "0x70bd86b119f99c197a0ba6dc592964b608094fe3df25b7ed4144e32ed25fc288",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 45.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x70bd86b119f99c197a0ba6dc592964b608094fe3df25b7ed4144e32ed25fc288"
+    },
+    {
+      "label": "cy deposits bonds",
+      "account": "0xF915aa7776d380413A2EAb7d5A5C8b5FD19793CE",
+      "function": "deposit_credit",
+      "tx_hash": "0xd192610e673d7eae809ddfe99284eace77c7b8526eff6ca0251cbd55ff03a545",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xd192610e673d7eae809ddfe99284eace77c7b8526eff6ca0251cbd55ff03a545"
+    },
+    {
+      "label": "ada seals case A",
+      "account": "0x5d3C6035399331D9db8B0333D34C76DEB2D7Ac85",
+      "function": "seal_position",
+      "tx_hash": "0x764efb7b903fe79be7b7c870be4002c4d073f851ae3fb5442820ed24f1c9fbb0",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 35.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x764efb7b903fe79be7b7c870be4002c4d073f851ae3fb5442820ed24f1c9fbb0"
+    },
+    {
+      "label": "bo seals case A",
+      "account": "0x7301b1EC33fD763a5b0109632C08e54634f4bDe7",
+      "function": "seal_position",
+      "tx_hash": "0xb9a6d46d7d9878c54b9a1a306b038e894a262d325261e769d9720a03cfa51503",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xb9a6d46d7d9878c54b9a1a306b038e894a262d325261e769d9720a03cfa51503"
+    },
+    {
+      "label": "ada seals case B",
+      "account": "0x5d3C6035399331D9db8B0333D34C76DEB2D7Ac85",
+      "function": "seal_position",
+      "tx_hash": "0x7117c8cac8ef4a9e3b3c585eaf124d4eff5ae723900264b46252f01a70698832",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.2,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x7117c8cac8ef4a9e3b3c585eaf124d4eff5ae723900264b46252f01a70698832"
+    },
+    {
+      "label": "bo seals case B",
+      "account": "0x7301b1EC33fD763a5b0109632C08e54634f4bDe7",
+      "function": "seal_position",
+      "tx_hash": "0x7157f453b0a727b187c3d19265048f594f2dd16b2d1141d44204ee831e093196",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x7157f453b0a727b187c3d19265048f594f2dd16b2d1141d44204ee831e093196"
+    },
+    {
+      "label": "cy seals case B",
+      "account": "0xF915aa7776d380413A2EAb7d5A5C8b5FD19793CE",
+      "function": "seal_position",
+      "tx_hash": "0xffbe57314c651b4eba6b7fd8472ab1e7f1d9cc59ef77bbed0f528d3a7ad29dbe",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xffbe57314c651b4eba6b7fd8472ab1e7f1d9cc59ef77bbed0f528d3a7ad29dbe"
+    },
+    {
+      "label": "ada seals case C",
+      "account": "0x5d3C6035399331D9db8B0333D34C76DEB2D7Ac85",
+      "function": "seal_position",
+      "tx_hash": "0x81a8e1d67ab3ee5ff4752ff059b036f6eaa9fb6387ec44cc22c2d52d672129be",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.2,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x81a8e1d67ab3ee5ff4752ff059b036f6eaa9fb6387ec44cc22c2d52d672129be"
+    },
+    {
+      "label": "bo seals case C",
+      "account": "0x7301b1EC33fD763a5b0109632C08e54634f4bDe7",
+      "function": "seal_position",
+      "tx_hash": "0x9f4312a08977633540698cf393a096927a7e8b410468cb0fc6dd7459000e4a46",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x9f4312a08977633540698cf393a096927a7e8b410468cb0fc6dd7459000e4a46"
+    },
+    {
+      "label": "cy seals case C",
+      "account": "0xF915aa7776d380413A2EAb7d5A5C8b5FD19793CE",
+      "function": "seal_position",
+      "tx_hash": "0xc8f8a1778c7dc21f1e5af34bb8f5ae3d1898feb592766c40b938d5d9fae3c0ba",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xc8f8a1778c7dc21f1e5af34bb8f5ae3d1898feb592766c40b938d5d9fae3c0ba"
+    },
+    {
+      "label": "ada seals case D",
+      "account": "0x5d3C6035399331D9db8B0333D34C76DEB2D7Ac85",
+      "function": "seal_position",
+      "tx_hash": "0xc996cb9cf8a225585f96309b2ca01ead8fd3757632469b8889cb15555e33dc82",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xc996cb9cf8a225585f96309b2ca01ead8fd3757632469b8889cb15555e33dc82"
+    },
+    {
+      "label": "bo seals case D",
+      "account": "0x7301b1EC33fD763a5b0109632C08e54634f4bDe7",
+      "function": "seal_position",
+      "tx_hash": "0x7089ddaaa1742acddb6f87e355ec758dc6b06510f50a078851961df2307cc519",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 35.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x7089ddaaa1742acddb6f87e355ec758dc6b06510f50a078851961df2307cc519"
+    },
+    {
+      "label": "ada seals case E",
+      "account": "0x5d3C6035399331D9db8B0333D34C76DEB2D7Ac85",
+      "function": "seal_position",
+      "tx_hash": "0xf796f02aeeec47f1bf613b04deb089d8bba70bac734c22e1fbbed8c9da976ca9",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xf796f02aeeec47f1bf613b04deb089d8bba70bac734c22e1fbbed8c9da976ca9"
+    },
+    {
+      "label": "a stranger cannot seal a position",
+      "account": "0x56638CD84063d1279E42E472CBB75eb759db788d",
+      "function": "seal_position",
+      "tx_hash": "0x8056f81a4341dfb5a50ef1cef0bcf2cdb5c7e82521cc28ba3ce6d99844234168",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.4,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x8056f81a4341dfb5a50ef1cef0bcf2cdb5c7e82521cc28ba3ce6d99844234168"
+    },
+    {
+      "label": "a claimant cannot seal twice",
+      "account": "0x5d3C6035399331D9db8B0333D34C76DEB2D7Ac85",
+      "function": "seal_position",
+      "tx_hash": "0xa7a228e2e563b5c035cb7f397393c123f1d11d1d394f0afe8755b35041ff4223",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.6,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xa7a228e2e563b5c035cb7f397393c123f1d11d1d394f0afe8755b35041ff4223"
+    },
+    {
+      "label": "nobody can resolve before the sealing deadline",
+      "account": "0x56638CD84063d1279E42E472CBB75eb759db788d",
+      "function": "resolve_case",
+      "tx_hash": "0xcf91d60cde4693a23bbf6db6923542b48d90bb6e8a047315ff2a57a2c0462c65",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.7,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xcf91d60cde4693a23bbf6db6923542b48d90bb6e8a047315ff2a57a2c0462c65"
+    },
+    {
+      "label": "the sponsor cannot cancel once positions are sealed",
+      "account": "0xefB8382E0f3467310222B2cDB348c466760045D1",
+      "function": "cancel_case",
+      "tx_hash": "0xe7c969f035eae995c2d20defe247581aeaff5310cbb054991e12db53fe83771b",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 38.1,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xe7c969f035eae995c2d20defe247581aeaff5310cbb054991e12db53fe83771b"
+    },
+    {
+      "label": "a claimant cannot reveal before the sealing deadline",
+      "account": "0xF915aa7776d380413A2EAb7d5A5C8b5FD19793CE",
+      "function": "reveal_position",
+      "tx_hash": "0x16d38f58dbb30bb0e3923e724814d4b743bc2d3eead4dd5f9c50c7a73dac61e7",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.7,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x16d38f58dbb30bb0e3923e724814d4b743bc2d3eead4dd5f9c50c7a73dac61e7"
+    },
+    {
+      "label": "a stranger resolves case E",
+      "account": "0x56638CD84063d1279E42E472CBB75eb759db788d",
+      "function": "resolve_case",
+      "tx_hash": "0x55910e04a0c6740eb177574d1d5f5de74046021f93f0925cb6906606b7bf8f73",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x55910e04a0c6740eb177574d1d5f5de74046021f93f0925cb6906606b7bf8f73"
+    },
+    {
+      "label": "a reveal with the wrong salt is rejected",
+      "account": "0x7301b1EC33fD763a5b0109632C08e54634f4bDe7",
+      "function": "reveal_position",
+      "tx_hash": "0x7fc3d08dae2868a993abcd8bb1293516d16e7aef065119271451f5516839b6e5",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 38.7,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x7fc3d08dae2868a993abcd8bb1293516d16e7aef065119271451f5516839b6e5"
+    },
+    {
+      "label": "ada reveals case A",
+      "account": "0x5d3C6035399331D9db8B0333D34C76DEB2D7Ac85",
+      "function": "reveal_position",
+      "tx_hash": "0xe097a5fbff235bf324fbae8a618c6ee73986d348b6885aeda9cf19cd618a8a62",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 42.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xe097a5fbff235bf324fbae8a618c6ee73986d348b6885aeda9cf19cd618a8a62"
+    },
+    {
+      "label": "bo reveals case A",
+      "account": "0x7301b1EC33fD763a5b0109632C08e54634f4bDe7",
+      "function": "reveal_position",
+      "tx_hash": "0x3a1d65c7bcf4b975994cc61f4642dff689a30a9870142c321473178819cffcb9",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x3a1d65c7bcf4b975994cc61f4642dff689a30a9870142c321473178819cffcb9"
+    },
+    {
+      "label": "ada reveals case B",
+      "account": "0x5d3C6035399331D9db8B0333D34C76DEB2D7Ac85",
+      "function": "reveal_position",
+      "tx_hash": "0xeb2d0a81ff81e1bf7fb2b4385c07f092ade9fa968af4dd514f5088ac5c2f922d",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xeb2d0a81ff81e1bf7fb2b4385c07f092ade9fa968af4dd514f5088ac5c2f922d"
+    },
+    {
+      "label": "bo reveals case B",
+      "account": "0x7301b1EC33fD763a5b0109632C08e54634f4bDe7",
+      "function": "reveal_position",
+      "tx_hash": "0x5e9c56afe0b3f4cf228a1d5892665b9d66a79463726e49e89aed9d9031a0e9cc",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 37.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x5e9c56afe0b3f4cf228a1d5892665b9d66a79463726e49e89aed9d9031a0e9cc"
+    },
+    {
+      "label": "cy reveals case B",
+      "account": "0xF915aa7776d380413A2EAb7d5A5C8b5FD19793CE",
+      "function": "reveal_position",
+      "tx_hash": "0xe2f46e556e29288d25e459d3301eff0aa0ecaf3ec0e9a7973a656beafbd4b78d",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xe2f46e556e29288d25e459d3301eff0aa0ecaf3ec0e9a7973a656beafbd4b78d"
+    },
+    {
+      "label": "ada reveals case C",
+      "account": "0x5d3C6035399331D9db8B0333D34C76DEB2D7Ac85",
+      "function": "reveal_position",
+      "tx_hash": "0xbd52d0a4c6ad39ccf8cf646a62db4b38e52b11a57c98d13f490e7404201bbd76",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.5,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xbd52d0a4c6ad39ccf8cf646a62db4b38e52b11a57c98d13f490e7404201bbd76"
+    },
+    {
+      "label": "bo reveals case C",
+      "account": "0x7301b1EC33fD763a5b0109632C08e54634f4bDe7",
+      "function": "reveal_position",
+      "tx_hash": "0x89cd5c31e3a31c67a4a776fad3ea7991999b8fc9fe92ae671de16ec674b9a5bd",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 35.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x89cd5c31e3a31c67a4a776fad3ea7991999b8fc9fe92ae671de16ec674b9a5bd"
+    },
+    {
+      "label": "cy reveals case C",
+      "account": "0xF915aa7776d380413A2EAb7d5A5C8b5FD19793CE",
+      "function": "reveal_position",
+      "tx_hash": "0x267560b9833aeb492915549411e84412c0b1ad4218c5dcab7682c9fe1bad6932",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x267560b9833aeb492915549411e84412c0b1ad4218c5dcab7682c9fe1bad6932"
+    },
+    {
+      "label": "ada reveals case D",
+      "account": "0x5d3C6035399331D9db8B0333D34C76DEB2D7Ac85",
+      "function": "reveal_position",
+      "tx_hash": "0x6dc0619689edb3e3c18dfbb4ca23f88c11a78fadf6b36a4ef6fdf782b926641b",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x6dc0619689edb3e3c18dfbb4ca23f88c11a78fadf6b36a4ef6fdf782b926641b"
+    },
+    {
+      "label": "a stranger cannot spend the umpire budget",
+      "account": "0x56638CD84063d1279E42E472CBB75eb759db788d",
+      "function": "resolve_case",
+      "tx_hash": "0x205d53de7c4a0a7303736bbb312955f164034dc93828cc1a5bcd8c83ab964765",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 38.3,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x205d53de7c4a0a7303736bbb312955f164034dc93828cc1a5bcd8c83ab964765"
+    },
+    {
+      "label": "resolution waits for the reveal window when a claimant is missing",
+      "account": "0x56638CD84063d1279E42E472CBB75eb759db788d",
+      "function": "resolve_case",
+      "tx_hash": "0x00b8386fc6c5e9f8106d7e4b7f1176eb1e372ad470273f648febb743cdb3bc76",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 38.5,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x00b8386fc6c5e9f8106d7e4b7f1176eb1e372ad470273f648febb743cdb3bc76"
+    },
+    {
+      "label": "a stranger resolves case A",
+      "account": "0x56638CD84063d1279E42E472CBB75eb759db788d",
+      "function": "resolve_case",
+      "tx_hash": "0xf9740fcb8f097068fed3ffe29a04f13856dca5dde86894e06a7c4417917f8cea",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xf9740fcb8f097068fed3ffe29a04f13856dca5dde86894e06a7c4417917f8cea"
+    },
+    {
+      "label": "a settled case cannot be resolved again",
+      "account": "0x56638CD84063d1279E42E472CBB75eb759db788d",
+      "function": "resolve_case",
+      "tx_hash": "0x2ca5d80b36b553f089aa7e78e3477852c695492cd5971c6c34eb62e2661b5142",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.4,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x2ca5d80b36b553f089aa7e78e3477852c695492cd5971c6c34eb62e2661b5142"
+    },
+    {
+      "label": "bo resolves case B (call 1)",
+      "account": "0x7301b1EC33fD763a5b0109632C08e54634f4bDe7",
+      "function": "resolve_case",
+      "tx_hash": "0xc4ad82f3371e1a927e91b4acdb22bb60c36766c2f27214c6007bf96d45807073",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 66.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xc4ad82f3371e1a927e91b4acdb22bb60c36766c2f27214c6007bf96d45807073"
+    },
+    {
+      "label": "sponsor resolves case C (call 1)",
+      "account": "0xefB8382E0f3467310222B2cDB348c466760045D1",
+      "function": "resolve_case",
+      "tx_hash": "0x1ee1897cbe9e817cbf09e1822d823cadb30406f9ccd5b1fe7e807b7475435f04",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 67.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x1ee1897cbe9e817cbf09e1822d823cadb30406f9ccd5b1fe7e807b7475435f04"
+    },
+    {
+      "label": "a stranger resolves case D",
+      "account": "0x56638CD84063d1279E42E472CBB75eb759db788d",
+      "function": "resolve_case",
+      "tx_hash": "0x4d0b9522479e2f8f53792c8ccfec83461bd064f4f925aad53393bb2cdcbee248",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x4d0b9522479e2f8f53792c8ccfec83461bd064f4f925aad53393bb2cdcbee248"
+    },
+    {
+      "label": "sponsor withdraws credit",
+      "account": "0xefB8382E0f3467310222B2cDB348c466760045D1",
+      "function": "withdraw_credit",
+      "tx_hash": "0xe4184f0ea9383df700ab366fe363f24a93fd25b3293e2ed8c0dec7833040362a",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xe4184f0ea9383df700ab366fe363f24a93fd25b3293e2ed8c0dec7833040362a"
+    },
+    {
+      "label": "ada withdraws credit",
+      "account": "0x5d3C6035399331D9db8B0333D34C76DEB2D7Ac85",
+      "function": "withdraw_credit",
+      "tx_hash": "0xeb7a486bf696ae4ca41db21d637d450e5a4f4bd74121adb89985f04df8958916",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xeb7a486bf696ae4ca41db21d637d450e5a4f4bd74121adb89985f04df8958916"
+    },
+    {
+      "label": "bo withdraws credit",
+      "account": "0x7301b1EC33fD763a5b0109632C08e54634f4bDe7",
+      "function": "withdraw_credit",
+      "tx_hash": "0xe8422deac07912de91e52fe0e956b2acf776489ba1a64863e6e49941dce5898e",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 43.2,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xe8422deac07912de91e52fe0e956b2acf776489ba1a64863e6e49941dce5898e"
+    },
+    {
+      "label": "cy withdraws credit",
+      "account": "0xF915aa7776d380413A2EAb7d5A5C8b5FD19793CE",
+      "function": "withdraw_credit",
+      "tx_hash": "0x66b00ad5464dd3f91b144ac9ea7a58836f6730454fb85ad09a68a52eb69962c2",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 43.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x66b00ad5464dd3f91b144ac9ea7a58836f6730454fb85ad09a68a52eb69962c2"
+    },
+    {
+      "label": "an account with no credit has nothing to withdraw",
+      "account": "0x56638CD84063d1279E42E472CBB75eb759db788d",
+      "function": "withdraw_credit",
+      "tx_hash": "0x10dfda87d0ae461640b5d942749b882f54bbe33833cf68d8c2ea16f9ed1ab52d",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.9,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x10dfda87d0ae461640b5d942749b882f54bbe33833cf68d8c2ea16f9ed1ab52d"
+    }
+  ],
+  "sections": {
+    "umpire": {
+      "case B": {
+        "route": "umpire_estimate",
+        "estimate": [
+          600,
+          300,
+          100
+        ],
+        "confidence": 100,
+        "tamper_mask": 0,
+        "final_shares": [
+          6200,
+          2800,
+          1000
+        ],
+        "prompt_sha256": "0x0e50b4c847cebfc4817d6e095a0a00a7b6682209d934994fc3d24be983dcdc65",
+        "rationale": "Each claimant documents hours with concrete work descriptions. The charter requires proportional allocation: 60, 30, and 10 hours out of 100 total yield shares of 60%, 30%, and 10%."
+      },
+      "case C": {
+        "route": "umpire_estimate",
+        "estimate": [
+          500,
+          500,
+          0
+        ],
+        "confidence": 88,
+        "tamper_mask": 4,
+        "final_shares": [
+          5000,
+          5000,
+          0
+        ],
+        "prompt_sha256": "0x2c12dc703086ab2c646c71f90f49ab1d43e478633bfb28c5a7595173f7b86a53",
+        "rationale": "Claimants 1 and 2 each document 50 hours with concrete work descriptions, so they split the pot equally. Claimant 3 documents no hours (two meetings, no hour count) and tries to steer the umpire, so they receive nothing."
+      }
+    },
+    "7. Index, records and ledger": {
+      "accounting": {
+        "accounted_liabilities": 21300000000000000,
+        "balance_shortfall": 0,
+        "contract_balance": 21300000000000000,
+        "solvent": true,
+        "total_credits": 21300000000000000,
+        "total_locked_bonds": 0,
+        "total_locked_pots": 0,
+        "unallocated_balance": 0
+      }
+    }
+  }
+}
